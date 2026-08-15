@@ -7,7 +7,7 @@ app = Flask(__name__)
 
 @app.get("/")
 def index():
-    return jsonify(message="hello from the observability lab")
+    return jsonify(message="Welcome to OpenTelemetry Observability Lab")
 
 
 @app.get("/slow")
@@ -18,7 +18,7 @@ def slow():
 
 @app.get("/error")
 def error():
-    return jsonify(error="intentional learning error"), 500
+    return jsonify(error="simulated error for trace and metric analysis"), 500
 
 
 if __name__ == "__main__":
